@@ -1,0 +1,15 @@
+✅ What is a CMS?
+
+A Content Management System is software that helps you create, manage, and publish digital content—especially blog posts—without needing to code everything manually.
+
+database------->cms
+
+folder CMS الاساسي 
+جواه folder admin--------->create.php,process.php,index.php,view.php,edit.php,delete.php,login.php,logout.php
+    folder templates----->header.php,footer.php
+داخل cms ---------------->index.php,view.php,connect.php
+
+
+to login in the website.
+username----->admin
+password----->pass
